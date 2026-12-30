@@ -1,0 +1,105 @@
+
+body {
+    background-color: #151525;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #00ff88;
+}
+
+#game {
+    width: 800px;
+    height: 400px;
+    background: linear-gradient(#36a9e1, #a0eaff);
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+    border: 4px solid white;
+    border-radius: 10px;
+}
+
+#world {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2400px;
+    height: 100%;
+}
+
+#player {
+    width: 48px;
+    height: 60px;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+    background: transparent;
+    z-index: 5;
+}
+
+#player svg {
+    display: block;
+    width: 48px;
+    height: 60px;
+    image-rendering: pixelated;
+}
+
+/* Chão */
+#game::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 25px;
+    background: #36a83c;
+    border-top: 5px solid #21752b;
+    z-index: 1;
+}
+
+/* Nuvens */
+.nuvem {
+    position: absolute;
+    width: 48px;
+    height: 16px;
+    background: white;
+    box-shadow: 16px -12px 0 white, 32px 0 0 white;
+    z-index: 2;
+}
+
+.nuvem1 { top: 65px; left: 100px; }
+.nuvem2 { top: 120px; left: 390px; }
+.nuvem3 { top: 45px; left: 650px; }
+.nuvem4 { top: 100px; left: 950px; }
+.nuvem5 { top: 55px; left: 1450px; }
+.nuvem6 { top: 130px; left: 2050px; }
+
+/* Árvores */
+.arvore {
+    position: absolute;
+    bottom: 30px;
+    width: 24px;
+    height: 45px;
+    background: #75421f;
+    z-index: 2;
+}
+
+.arvore::before {
+    content: "";
+    position: absolute;
+    width: 60px;
+    height: 40px;
+    background: #087b32;
+    left: -18px;
+    top: -25px;
+    box-shadow: 0 -10px 0 #159b40;
+}
+
+.arvore1 { left: 150px; }
+.arvore2 { left: 550px; }
+.arvore3 { left: 700px; }
+.arvore4 { left: 1000px; }
+.arvore5 { left: 1500px; }
+.arvore6 { left: 2100px; }
